@@ -17,7 +17,7 @@ This Wiki will expand on the following testing areas:
 
 ### **QoS (Quality of Service):** 
 
-How to measure load, performance, reliability, availability and scalability of mobile apps. In this Wiki we will focus on Cloud Testing, which “refers to testing and measurement activities on a cloud-based environment and infrastructure by leveraging cloud technologies and solutions” (Gao, Bai, & Tsai, 2011)
+How to measure load, performance, reliability, availability and scalability of mobile apps.  We will generate simulated user access, test data and it involves online monitor and evaluation (Gao, Bai, & Tsai, 2011)
 
 
 ### **Usability testing:** 
@@ -26,6 +26,8 @@ This type of test is conducted to evaluate how seamlessly a system integrates wi
 
 
 ## REFERENCES
+
+Gao, J., Bai, X., & Tsai, W.-T. (2011). Cloud testing-issues, challenges, needs and practice. Software Engineering: An International Journal, 1(1), 9–23.
 
 Gao, J., Tsai, W.-T., Paul, R., Bai, X., & Uehara, T. (2014). Mobile Testing-as-a-Service (MTaaS) -- Infrastructures, Issues, Solutions and Needs. In 2014 IEEE 15th International Symposium on High-Assurance Systems Engineering (pp. 158–167). IEEE. [https://doi.org/10.1109/HASE.2014.30](https://doi.org/10.1109/HASE.2014.30)
 
