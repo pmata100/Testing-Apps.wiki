@@ -12,7 +12,7 @@ This Wiki will expand on the following testing areas:
 
 1. End-to-End transactions 
 2. End-user functional scenarios
-3) Inter-operation capabilities, e.g APIs and connectivity to other apps.
+3. Inter-operation capabilities, e.g APIs and connectivity to other apps.
 
 
 ### **QoS (Quality of Service):** 
