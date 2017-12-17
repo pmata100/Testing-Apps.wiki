@@ -5,7 +5,7 @@ Testing a mobile app is the process of evaluating whether an app meets the funct
 **Figure 1:** Special Features and Focuses in Mobile APP Testing (Gao et al., 2014)
 
 
-This Wiki focus on the following testing areas:
+This Wiki will expand on the following testing areas:
 
 
 ### **Functional Feature Testing:** 
