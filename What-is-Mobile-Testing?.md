@@ -16,7 +16,7 @@ This Wiki will expand on the following testing areas:
 
 ### **QoS (Quality of Service):** 
 
-How to measure load, performance, reliability, availability and scalability.
+How to measure load, performance, reliability, availability and scalability. In this Wiki we will focus on Cloud Testing, which cloud “leverages cloud computing environments and seeks to simulate real-world user traffic as a means of load or stress testing Web sites” (Gao, Bai, & Tsai, 2011)
 
 
 ### **Usability testing:** 
