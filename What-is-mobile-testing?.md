@@ -9,7 +9,11 @@ This Wiki focus on the following testing areas:
 
 
 **Functional Feature Testing:** 1) End-to-End transactions 2) End-user functional scenarios.
+
+
 **QoS (Quality of Service):** How to measure load, performance, reliability, availability and scalability.
+
+
 **Usability testing:** Usability testing – This type of test is conducted to evaluate how seamlessly a system integrates with users work routines, thus minimizing user struggles related to computer's functions and user interface (Jaspers, 2009). Jaspers divides usability assessments into tow main categories: Expert-based inspections and User-based inspections. In expert-based testing, skilled evaluators provide guidelines and general advise on how humans process a task. User Performance test include measures such as log-file and keystroke analysis, participatory evaluation and questionnaires or interviews. Various methods can be used for both types of testing, among which the author lists; Think Aloud (Jaspers, 2009; Mata, Chamney, Viner, Archibald, & Peyton, 2015), Cognitive Walkthrough and heuristic evaluation. These methods are useful to evaluate app prototypes and guide an iterative process of development. 
 
 
