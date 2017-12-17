@@ -1,4 +1,4 @@
-Testing a mobile app is the process of evaluating whether an app meets the functional, usability and consistency criteria. It can be a manual or an automated process (WIKIPEDIA, 2017). Gao, Tsai, Paul, et al. (2014) suggest the following focus areas for mobile app testing:
+Testing a mobile app is the process of evaluating whether an app meets the functional, usability and consistency criteria specified for the app. It can be a manual or an automated process (WIKIPEDIA, 2017). Gao, Tsai, Paul, et al. (2014) suggest the following testing categories and main focus areas for each when conducting mobile app testing:
 
 ![screen shot 2017-12-17 at 12 45 18 am](https://user-images.githubusercontent.com/11915117/34077028-fa118082-e2c5-11e7-97fe-ba2ca80db118.png)
 
