@@ -1,0 +1,22 @@
+# What is Testing?
+	
+Testing an app is the process of evaluating whether an app meets the functional, usability and consistency criteria. It can be a manual or an automated process (WIKIPEDIA, 2017). Gao, Tsai, Paul, et al. (2014) categorized divide the testing process in the following main areas of focus: 
+
+<IMAGE>
+
+This Wiki focus on the following testing areas:
+
+
+**Functional Feature Testing:** 1) End-to-End transactions 2) End-user functional scenarios.
+**QoS (Quality of Service):** How to measure load, performance, reliability, availability and scalability.
+**Usability testing:** Usability testing – This type of test is conducted to evaluate how seamlessly a system integrates with users work routines, thus minimizing user struggles related to computer's functions and user interface (Jaspers, 2009). Jaspers divides usability assessments into tow main categories: Expert-based inspections and User-based inspections. In expert-based testing, skilled evaluators provide guidelines and general advise on how humans process a task. User Performance test include measures such as log-file and keystroke analysis, participatory evaluation and questionnaires or interviews. Various methods can be used for both types of testing, among which the author lists; Think Aloud (Jaspers, 2009; Mata, Chamney, Viner, Archibald, & Peyton, 2015), Cognitive Walkthrough and heuristic evaluation. These methods are useful to evaluate app prototypes and guide an iterative process of development. 
+
+
+## REFERENCES
+
+Gao, J., Tsai, W.-T., Paul, R., Bai, X., & Uehara, T. (2014). Mobile Testing-as-a-Service (MTaaS) -- Infrastructures, Issues, Solutions and Needs. In 2014 IEEE 15th International Symposium on High-Assurance Systems Engineering (pp. 158–167). IEEE. https://doi.org/10.1109/HASE.2014.30
+Jaspers, M. W. M. (2009). A comparison of usability methods for testing interactive health technologies: Methodological aspects and empirical evidence. International Journal of Medical Informatics, 78(5), 340–353. https://doi.org/10.1016/J.IJMEDINF.2008.10.002
+Mata, P., Chamney, A., Viner, G., Archibald, D., & Peyton, L. (2015). A development framework for mobile healthcare monitoring apps. Personal and Ubiquitous Computing, 19(3–4), 623–633. https://doi.org/10.1007/s00779-015-0849-9
+WIKIPEDIA. (2017). Mobile application testing.
+
+
