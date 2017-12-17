@@ -31,6 +31,5 @@ Gao, J., Tsai, W.-T., Paul, R., Bai, X., & Uehara, T. (2014). Mobile Testing-as-
 Jaspers, M. W. M. (2009). A comparison of usability methods for testing interactive health technologies: Methodological aspects and empirical evidence. International Journal of Medical Informatics, 78(5), 340–353. [https://doi.org/10.1016/J.IJMEDINF.2008.10.002](https://doi.org/10.1016/J.IJMEDINF.2008.10.002)
 
 Mata, P., Chamney, A., Viner, G., Archibald, D., & Peyton, L. (2015). A development framework for mobile healthcare monitoring apps. Personal and Ubiquitous Computing, 19(3–4), 623–633. [https://doi.org/10.1007/s00779-015-0849-9](https://doi.org/10.1007/s00779-015-0849-9)
+
 WIKIPEDIA. (2017). Mobile application testing.
-
-
