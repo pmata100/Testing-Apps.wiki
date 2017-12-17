@@ -21,7 +21,7 @@ How to measure load, performance, reliability, availability and scalability.
 
 ### **Usability testing:** 
 
-Usability testing – This type of test is conducted to evaluate how seamlessly a system integrates with users work routines, thus minimizing user struggles related to computer's functions and user interface (Jaspers, 2009). Jaspers divides usability assessments into tow main categories: Expert-based inspections and User-based inspections. In expert-based testing, skilled evaluators provide guidelines and general advise on how humans process a task. User Performance test include measures such as log-file and keystroke analysis, participatory evaluation and questionnaires or interviews. Various methods can be used for both types of testing, among which the author lists; Think Aloud (Jaspers, 2009; Mata, Chamney, Viner, Archibald, & Peyton, 2015), Cognitive Walkthrough and heuristic evaluation. These methods are useful to evaluate app prototypes and guide an iterative process of development. 
+This type of test is conducted to evaluate how seamlessly a system integrates with users work routines, thus minimizing user struggles related to computer's functions and user interface (Jaspers, 2009). Jaspers divides usability assessments into tow main categories: Expert-based inspections and User-based inspections. In expert-based testing, skilled evaluators provide guidelines and general advise on how humans process a task. User-based inspections include measures such as log-file and keystroke analysis, participatory evaluation and questionnaires or interviews. Various methods can be used for both types of testing, among which the author lists; Cognitive Walkthrough and heuristic for expert-based testing and Think Aloud  (Jaspers, 2009; Mata, Chamney, Viner, Archibald, & Peyton, 2015), Cognitive Walkthrough and heuristic evaluation. These methods are useful to evaluate app prototypes and guide an iterative process of development. 
 
 
 ## REFERENCES
@@ -32,4 +32,4 @@ Jaspers, M. W. M. (2009). A comparison of usability methods for testing interact
 
 Mata, P., Chamney, A., Viner, G., Archibald, D., & Peyton, L. (2015). A development framework for mobile healthcare monitoring apps. Personal and Ubiquitous Computing, 19(3–4), 623–633. [https://doi.org/10.1007/s00779-015-0849-9](https://doi.org/10.1007/s00779-015-0849-9)
 
-WIKIPEDIA. (2017). Mobile application testing.
+WIKIPEDIA. (2017). Mobile application testing. Retrieved from [https://en.wikipedia.org/wiki/Mobile_application_testing](https://en.wikipedia.org/wiki/Mobile_application_testing)
