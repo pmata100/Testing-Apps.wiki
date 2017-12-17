@@ -8,6 +8,4 @@ Overview
 
 
   * [Functional Testing](https://github.com/pmata100/Testing-Apps/wiki/Functional-Testing:-How-to-write-a-testing-plan%3F)
-
-
   * [Quality of Service Testing](https://github.com/pmata100/Testing-Apps/wiki/Quality-of-Service-(QofS)-Testing)
