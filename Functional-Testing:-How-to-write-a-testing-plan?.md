@@ -1,1 +1,0 @@
-Functional Testing: How to write a testing plan?
