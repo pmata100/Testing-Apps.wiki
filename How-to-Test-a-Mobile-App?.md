@@ -6,6 +6,9 @@
 
 * End-user functional scenarios.
 
+* Inter-operation capabilities, e.g APIs and connectivity to other apps.
+
+
 
 ### QoS (Quality of Service): 
 
