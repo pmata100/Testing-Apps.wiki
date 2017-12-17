@@ -2,8 +2,8 @@
 
 This wiki will give you an introduction on how to test and evaluate an app. The following topics are presented in this Wiki:
 
-* What is testing?
-* How to evaluate an App?
+* What is Mobile testing?
+* How to test a mobile an App?
 * How to write a testing plan?
 * Tools available for testing apps
 * How to check queries in an app?
