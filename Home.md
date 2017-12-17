@@ -9,7 +9,7 @@ This wiki will give you an introduction on how to test and evaluate an app. The 
 * How to check queries in an app?
 * How to check reports?
 * Testing tools - Tutorials
-* Assignment: Testing plan for the Sample App
+* Assignment: Testing plan for 'Sample App'
 * Project: Testing plan for CWS
 
 
