@@ -4,7 +4,7 @@ This wiki will give you an introduction on how to test and evaluate an app. The 
 
 * What is mobile testing?
 * How to test a mobile an App?
-  * Functional Testing: How to write a testing plan?
+  * Functional Testing: Functional Web, Functional Mobile, Queries, Reports, Administrative Module, test plan.
   * Quality of Service Testing: Tools available for testing apps
 * How to check queries in an app?
 * How to check reports?
