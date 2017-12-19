@@ -8,4 +8,5 @@ Testing a Mobile App
 
   * [Testing Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
   * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
-  * [Quality of Service Testing](https://github.com/pmata100/Testing-Apps/wiki/Quality-of-Service-(QofS)-Testing)
+
+Assignment: Testing the 'Sample App'
