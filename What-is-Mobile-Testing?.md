@@ -10,9 +10,7 @@ This Wiki will expand on the following testing areas:
 
 ### **Functional Feature Testing:** 
 
-1. End-to-End transactions 
-2. End-user functional scenarios
-3. Inter-operation capabilities, e.g APIs and connectivity to other apps.
+Functional testing is designed to test UI functions and API service functions. The aim of this type of testing is to determine whether each function in the app complies with user requirements.
 
 
 ### **QoS (Quality of Service):** 
