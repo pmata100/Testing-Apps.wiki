@@ -8,5 +8,7 @@ Testing a Mobile App
 
   * [Testing Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
   * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
+    [JMETER]
+    [JBlaze]
 
 Assignment: Testing the 'Sample App'
