@@ -14,7 +14,7 @@ In this Wiki, we will focus on the following element of a test plan: JMeter Thre
 
 ## JMeter Thread Groups 
 
-JMeter Thread Groups control the number of threads or users that will hit the application. For each Thread Group, you can control the following elements:
+JMeter Thread Groups control the number of threads (users) that will hit the application. For each Thread Group, you can control the following elements:
 
 
 * Number of Threads: Number of users that will hit the application
