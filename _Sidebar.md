@@ -13,9 +13,7 @@ TESTING A MOBILE APP
 
 
 
-TUTORIALS
-
-  * [JMeter](https://github.com/pmata100/Testing-Apps/wiki/TUTORIALS)
+[TUTORIALS](https://github.com/pmata100/Testing-Apps/wiki/TUTORIALS)
 
 ASSIGNMENT
 
