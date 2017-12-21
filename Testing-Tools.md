@@ -9,10 +9,10 @@ Is an open source application, 100% Pure Java, designed to load test functional 
 **Performance test** is carried over to measure how different components of an app perform under specific conditions. This type of tests are designed to ensure scalability and reliability of the product or system and allows identifying any possible performance issues so they can be addressed prior to deployment of an app. Performance tests can be classified into different categories . This Wiki will focus on the following two types of performance tests:
 
 
-a)	Load Test, is the process of adding load to a system to measure and analyze response of the system. Load Tests measures system response under expected workload circumstances.
+  a) **Load Test**, is the process of adding load to a system to measure and analyze response of the system. Load Tests measures system response under expected workload circumstances.
 
 
-b)	Stress Test, is the process of adding load to a system above the expected maximum load in order to measure response of the systems during peak workload conditions.
+  b) **Stress Test**, is the process of adding load to a system above the expected maximum load in order to measure response of the systems during peak workload conditions.
 
 
 JMeter can be used to conduct performance tests. You will need to follow the steps below to conduct a Load test with JMeter (Apache Software Foundation, 2017b) :
