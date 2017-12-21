@@ -17,7 +17,7 @@ Use the following template to complete your test plan:
 
 ## Step 3
 
-Create a Test plan in BlazeMeter: 
+Create a Load Test plan in BlazeMeter. 
 
 
 ## Step 4
