@@ -33,5 +33,7 @@ Open the exported .jmx file in JMeter
 
 ![open jmx in jmeter](https://user-images.githubusercontent.com/11915117/34277412-933c371a-e673-11e7-8f1e-1b2ae29d0b64.png)
 
+Make sure the first Thread Group is created, as shown in the image below:
+
 
 ## Step 5
