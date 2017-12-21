@@ -24,4 +24,10 @@ Once the extension is added to your browser, you will see the BlazeMeter icon on
 
 ![blazemeter test 1](https://user-images.githubusercontent.com/11915117/34244021-9542f8b4-e5f1-11e7-9dca-512095bac0ba.png)
 
+Once the .jmx is generated/exported, you can open the file in JMeter to run various test scenarios. 
+
+
+
+
+
 
