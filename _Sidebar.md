@@ -4,7 +4,7 @@ Overview
 
 [What is Mobile Testing](https://github.com/pmata100/Testing-Apps/wiki/What-is-Mobile-Testing%3F)
 
-Testing a Mobile App
+TESTING A MOBILE APP
 
   * [Test Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
   * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)  
@@ -14,9 +14,9 @@ Testing a Mobile App
 
 
 
-[Tutorials](https://github.com/pmata100/Testing-Apps/wiki/TUTORIALS)
+[TUTORIALS](https://github.com/pmata100/Testing-Apps/wiki/TUTORIALS)
 
-Assignment
+ASSIGNMENT
 
 * [Testing the 'Sample App'](https://github.com/pmata100/Testing-Apps/wiki/Asignment:-Testing-the-Sample-App)  
   
