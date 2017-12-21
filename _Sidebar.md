@@ -18,4 +18,4 @@ Testing a Mobile App
 Assignment
 
 * [Testing the 'Sample App'](https://github.com/pmata100/Testing-Apps/wiki/Asignment:-Testing-the-Sample-App)
-* [Assignment Walkthrough]()
+  * [Assignment Walkthrough](https://github.com/pmata100/Testing-Apps/wiki/Assignment-Walkthrough)
