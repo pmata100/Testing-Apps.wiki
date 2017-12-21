@@ -27,7 +27,7 @@ Include in your Test plan the following users and corresponding access privilege
 
 ## 2. Test Performance
 
-Once you have confirmed all items in your functional test plan have passed the test, create a Test Plan for testing performance of the the Sample App. 
+Once you have confirmed all items in your functional test plan have passed the test, create a Test Plan for testing performance of the the 'Sample' App. 
 
 To complete this step, please make sure you have completed the steps below:
 
