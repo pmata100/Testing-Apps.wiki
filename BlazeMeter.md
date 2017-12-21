@@ -16,7 +16,7 @@ Once the extension is added to your browser, you will see the BlazeMeter icon on
 
 ## Record a test plan with BlazeMeter 
 
-1. Enter the Test Name
+1. Enter the Name of your Test
 2. Click on the Start Recording HTTP/S Traffic button
 3. Go To the URL you want to test
 4. Once you have finished, click on the Stop Recording button
