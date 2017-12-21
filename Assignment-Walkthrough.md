@@ -29,5 +29,9 @@ Create a 'Load Test' plan in BlazeMeter for Login Screen
 
 ## Step 4
 
+Open the exported .jmx file in JMeter
+
+
+
 
 ## Step 5
