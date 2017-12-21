@@ -16,7 +16,11 @@ According to IEEE Computer Society Software & Systems Engineering Standards Comm
 
 ## TEST PLAN - Example
 
-The following test plan  template was used for the RPP application. RPP is a clinical performance monitoring app developed to help medical students monitor their progress towards the curriculum goals. The app let medical students monitor the depth and breadth of clinical conditions they are exposed to during their medical training. The Test plan was developed by Akosua Asamoah, MEBT student.
+Following is an example of a test plan desing for testing the RPP application. 
+
+RPP is a clinical performance monitoring app developed to help medical students track their progress towards achivement of medical training curriculum goals. The app let medical students monitor the depth and breadth of clinical conditions they are exposed to during their medical training. It offers a report section, where students can see at a glance how well they are doing during their training years. The Test plan was developed by Akosua Asamoah, MEBT student at the University of Ottawa. 
+
+The following are snapshots of the different test types included in the plan.
 
 ### Version Control
 
@@ -25,7 +29,6 @@ The following test plan  template was used for the RPP application. RPP is a cli
 ### Functional Test
 
 ![functional test - example](https://user-images.githubusercontent.com/11915117/34261115-2510e886-e636-11e7-8335-57d98360a5a3.png)
-
 
 ### Functional Mobile
 
