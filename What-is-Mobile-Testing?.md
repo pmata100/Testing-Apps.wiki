@@ -8,22 +8,22 @@ Testing a mobile app is the process of evaluating whether an app meets the funct
 This Wiki will expand on the following testing areas:
 
 
-### **Functional Feature Testing:** 
+## Functional Feature Testing
 
 Functional testing is designed to test UI functions and API service functions. The aim of this type of testing is to determine whether each function in the app complies with user requirements.
 
 
-### **QoS (Quality of Service):** 
+## QoS (Quality of Service)
 
 How to measure load, performance, reliability, availability and scalability of mobile apps.  We will generate simulated user access, test data and it involves online monitor and evaluation (Gao, Bai, & Tsai, 2011)
 
 
-### **Usability testing:** 
+## Usability testing
 
 This type of test is conducted to evaluate how seamlessly a system integrates with users work routines, thus minimizing user struggles related to computer's functions and user interface (Jaspers, 2009). Jaspers divides usability assessments into two main categories: Expert-based inspections and User-based inspections. During  expert-based testing, skilled evaluators provide guidelines and general advise on how humans process a task. User-based inspections include measures such as log-file and keystroke analysis, participatory evaluation and questionnaires or interviews. Various methods can be used for both types of testing, among which the author lists; Cognitive Walkthrough and heuristic for expert-based testing and Think Aloud  (Jaspers, 2009; Mata, Chamney, Viner, Archibald, & Peyton, 2015) for user-based testing. These methods are useful to evaluate app prototypes and guide an iterative process of development. 
 
 
-## REFERENCES
+### REFERENCES
 
 Gao, J., Bai, X., & Tsai, W.-T. (2011). Cloud testing-issues, challenges, needs and practice. Software Engineering: An International Journal, 1(1), 9–23.
 
