@@ -37,7 +37,7 @@ Listeners let you visualize ("listen") your JMeter test plan results. Some of Li
 
  * Graphs: Used to visualize response times on a graph.
  * Results Tree: Shows details of sampler requests and responses. 
- * Tables and aggregate result: Shows summary of sampler response.
+ * Tables and Summary Reports: Shows summary of sampler response.
 
 **Listener: Results Graph Example**
 
@@ -48,7 +48,8 @@ Listeners let you visualize ("listen") your JMeter test plan results. Some of Li
 
 ![listener example - tree](https://user-images.githubusercontent.com/11915117/34259478-5fc9e820-e630-11e7-9e12-921ade8098b2.png)
 
-**Listener: Results Table Example**
+**Listener: Results Summary Example**
+
 
 
 
