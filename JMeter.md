@@ -35,7 +35,7 @@ The following images show examples of JMeter GUI.
 
 ## Listeners
 
-Listeners let you visualize ("listen") your JMeter test plan results. Some Listener visualizations types you can use in JMeter include:
+Listeners let you visualize ("listen") your JMeter test plan results. Some Listener visualizations types you can use in JMeter are:
 
  * Graphs: Used to visualize response times on a graph.
  * Results Tree: Shows details of sampler requests and responses. 
