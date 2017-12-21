@@ -2,7 +2,7 @@ Testing Tools
 
 ### TUTORIALS
 
-JMeter - Building a Testing Plan: [http://jmeter.apache.org/usermanual/build-test-plan.html](http://jmeter.apache.org/usermanual/build-test-plan.html)
+JMeter - [http://jmeter.apache.org/usermanual/build-test-plan.html](http://jmeter.apache.org/usermanual/build-test-plan.html)
 
 ### REFERENCES
 Apache Software Foundation. (2017a). Apache JMeter - Apache JMeterTM. Retrieved December 20, 2017, from [http://jmeter.apache.org/](http://jmeter.apache.org/)
