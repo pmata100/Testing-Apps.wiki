@@ -39,6 +39,11 @@ Listeners let you visualize ("listen") your JMeter test plan results in the form
  * Results Tree: Shows details of sampler requests and responses. 
  * Tables and aggregate result: Shows summary of sampler response.
 
+Listener/Graph - Example
+
+![listener example](https://user-images.githubusercontent.com/11915117/34244636-3c5104be-e5f4-11e7-95ef-20e5019f6576.png)
+
+
 
 
 
