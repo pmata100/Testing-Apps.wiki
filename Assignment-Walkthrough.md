@@ -25,8 +25,7 @@ Create a 'Load Test' plan in BlazeMeter for Login Screen
   4. Once you have finished recording - Click on Stop
   5. Export the file to JMeter by clicking on .jmx
 
-![export jmx](https://user-images.githubusercontent.com/11915117/34276968-d2480134-e671-11e7-9438-cb4d2c77553b.png)
-
+![export jmx](https://user-images.githubusercontent.com/11915117/34277023-1504f91e-e672-11e7-87b3-7a156ac5ea5a.png)
 
 ## Step 4
 
