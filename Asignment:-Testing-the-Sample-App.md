@@ -1,8 +1,10 @@
 # Requirements
 
-1. Create a Test plan for functional testing of the Sample App: http://quickforms3.eecs.uottawa.ca/sample/index.html
+## 1. Test Plan
 
-  Make sure ytoou include in your test plan the following items:
+Create a Test plan for functional testing of the Sample App: http://quickforms3.eecs.uottawa.ca/sample/index.html
+
+  Make sure to include in your test plan the following items:
 
    * Control Version
    * Functional Test
@@ -11,7 +13,9 @@
    * Report Test
    * Dashboard
 
-2. Once you have confirmed all items in your functional test plan have passed the test, create a Test Plan for testing performance of the the Sample App. To complete this step, please make sure you have followed the steps below:
+## 2. Test Performance
+
+Once you have confirmed all items in your functional test plan have passed the test, create a Test Plan for testing performance of the the Sample App. To complete this step, please make sure you have followed the steps below:
 
    1. Use BlazeMeter to generate the test plan
    2. Open your test plan in JMeter
