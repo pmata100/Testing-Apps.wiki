@@ -8,7 +8,9 @@ To create a performance test with JMeter, you will need to follow the steps belo
 
 In this Wiki, we will focus on JMeter Threads Groups and Listeners. 
 
-**JMeter Thread Groups** control the number of threads or users that will hit the application. For each Thread Group, you can control the following elements:
+## JMeter Thread Groups 
+
+JMeter Thread Groups control the number of threads or users that will hit the application. For each Thread Group, you can control the following elements:
 
 
 * Number of Threads: Number of users that will hit the application
@@ -25,7 +27,9 @@ Figure 1: JMeter Add New Thread Group
 
 Figure 2: JMeter Thread Group - Detail
 
-**Listeners** let you visualize ("listen") your JMeter test plan results in the form of tables, graphs, trees or aggregate reports.
+## Listeners
+
+Listeners let you visualize ("listen") your JMeter test plan results in the form of tables, graphs, trees or aggregate reports.
 
 
 
