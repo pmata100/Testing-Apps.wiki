@@ -1,7 +1,9 @@
 Once the functionality of the app has been tested, the next step will be to test the app for Quality of Service (QofS). This type of test will measure load, performance, reliability, scalability and availability. There are various tools that can be used for this purpose. In this Wiki, we will provide an introduction to two tools that can be used for performance testing: JMeter and BlazeMeter.
 
 
-## JMeter: Is an open source application, 100% Pure Java, designed to load test functional behaviour and measure performance (Apache Software Foundation, 2017a). 
+## JMeter: 
+
+Is an open source application, 100% Pure Java, designed to load test functional behaviour and measure performance (Apache Software Foundation, 2017a). 
 
 
 **Performance test** is carried over to measure how different components of an app perform under specific conditions. This type of tests are designed to ensure scalability and reliability of the product or system and allows identifying any possible performance issues so they can be addressed prior to deployment of an app. Performance tests can be classified into different categories . This Wiki will focus on the following two types of performance tests:
