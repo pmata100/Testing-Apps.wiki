@@ -1,3 +1,5 @@
+# TEST PLAN
+
 ## Step 1    
 Create a test plan - Version Control, which includes the following elements:    
 * Date
@@ -15,7 +17,9 @@ Use the following template to create your test plan:
 
 **_Note:_** Make sure to include both user types (Admins and Users) in your test cases.
 
-## Step 3
+### LOAD TEST 
+
+## Step 1
 
 Create a 'Load Test' plan in BlazeMeter for Login Screen
 
@@ -27,7 +31,7 @@ Create a 'Load Test' plan in BlazeMeter for Login Screen
 
 ![export jmx](https://user-images.githubusercontent.com/11915117/34277235-e1111b00-e672-11e7-9392-c539abfda365.png)
 
-## Step 4
+## Step 2
 
 Open the exported .jmx file in JMeter
 
@@ -37,7 +41,7 @@ Make sure the first Thread Group is created, as shown in the image below:
 
 ![thread group - sample app](https://user-images.githubusercontent.com/11915117/34277499-02f52fda-e674-11e7-830a-7e1ffa1bc68a.png)
 
-## Step 5
+## Step 3
 
 Duplicate the Thread Group to add different test scenarios. See image below.
 
@@ -47,7 +51,7 @@ Modify number of users, ramp up time and loop count. See image below.
 
 ![modify thread group](https://user-images.githubusercontent.com/11915117/34278320-03680434-e678-11e7-9a29-126440c69f11.png)
 
-## Step 6
+## Step 4
 
 Add at least one Listener type to visualize test results. See image below.
 
