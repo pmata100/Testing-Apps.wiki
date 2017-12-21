@@ -26,6 +26,8 @@ Once the extension is added to your browser, you will see the BlazeMeter icon on
 
 Once the .jmx is generated/exported, you can open the file in JMeter to run various test scenarios. 
 
+![sample app thread group sample](https://user-images.githubusercontent.com/11915117/34244310-b012fa9e-e5f2-11e7-8352-389ae5e9dff7.png)
+
 
 
 
