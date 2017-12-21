@@ -8,7 +8,7 @@ Testing Tools
 
 * [Download Latest JMeter Release](http://jmeter.apache.org/download_jmeter.cgi. 
 
-  To Run JMeter, in the folder selected for the download, select Binaries -> apache-jmeter-3.3.zip -> bin  and run meter.bat (for Windows) or jmeter (for Unix) file.
+  To Run JMeter, in the folder selected for the download, select Binaries -> apache-jmeter-3.3.zip -> bin  and run jmeter.bat (for Windows) or jmeter (for Unix) file.
 
 ### REFERENCES
 Apache Software Foundation. (2017a). Apache JMeter - Apache JMeterTM. Retrieved December 20, 2017, from [http://jmeter.apache.org/](http://jmeter.apache.org/)
