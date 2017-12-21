@@ -39,6 +39,8 @@ Figure 2: JMeter Thread Group - Detail
 
 **Listeners** let you visualize ("listen") your JMeter test plan results in the form of tables, graphs, trees or aggregate reports.
 
+
+
 **2. Load Test running**
 
 **3. Load Test Analysis**
