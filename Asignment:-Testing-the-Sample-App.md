@@ -15,11 +15,11 @@ Make sure to include in your test plan the following items:
 
 Include in your Test plan the following users and corresponding access privileges:
 
-* **Admins - Role: Admin **   
+* **Admins - Role: Admin**   
   Username: admin    
   Password: admin
 
-* **TestUser - Role: User **   
+* **TestUser - Role: User**   
   Username: TestUser    
   Password: testuser
 
