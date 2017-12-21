@@ -22,3 +22,6 @@ Once the extension is added to your browser, you will see the BlazeMeter icon on
 4. Once you have finished, click on the Stop Recording button
 5. Click on the .jmx button to export the file to JMeter
 
+![blazemeter test 1](https://user-images.githubusercontent.com/11915117/34244021-9542f8b4-e5f1-11e7-9dca-512095bac0ba.png)
+
+
