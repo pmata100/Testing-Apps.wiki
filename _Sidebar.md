@@ -7,7 +7,7 @@ Overview
 Testing a Mobile App
 
   * [Test Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
-  * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
+  * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)    
     * [JMeter](https://github.com/pmata100/Testing-Apps/wiki/JMeter)
     * [BlazeMeter -> Load Test in JMeter](https://github.com/pmata100/Testing-Apps/wiki/BlazeMeter)
 
@@ -17,5 +17,5 @@ Testing a Mobile App
 
 Assignment
 
-* [Testing the 'Sample App'](https://github.com/pmata100/Testing-Apps/wiki/Asignment:-Testing-the-Sample-App)
+* [Testing the 'Sample App'](https://github.com/pmata100/Testing-Apps/wiki/Asignment:-Testing-the-Sample-App)    
   * [Assignment Walkthrough](https://github.com/pmata100/Testing-Apps/wiki/Assignment-Walkthrough)
