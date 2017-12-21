@@ -15,5 +15,5 @@ Stress Test is the process of adding load to a system above the expected maximum
 There are various tools that can be used for this purpose. In this Wiki, we will provide an introduction to two tools that can be used for performance testing: 
 
 * [JMeter](https://github.com/pmata100/Testing-Apps/wiki/JMeter)
-* BlazeMeter
+* BlazeMeter(https://github.com/pmata100/Testing-Apps/wiki/BlazeMeter)
 
