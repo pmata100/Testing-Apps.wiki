@@ -8,8 +8,10 @@ Testing a Mobile App
 
   * [Test Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
   * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
-  * Tutorials
-   * JMeter
+
+
+  * TUTORIALS
+    * JMeter
 
 
 
