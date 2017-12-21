@@ -6,7 +6,7 @@ JMeter
 
 * [Building a Test Plan](http://jmeter.apache.org/usermanual/build-test-plan.html)
 
-* [Download Latest JMeter Release](http://jmeter.apache.org/usermanual/build-test-plan.html)
+* [Download Latest JMeter Release](http://jmeter.apache.org/download_jmeter.cgi)
 
 ### REFERENCES
 Apache Software Foundation. (2017a). Apache JMeter - Apache JMeterTM. Retrieved December 20, 2017, from [http://jmeter.apache.org/](http://jmeter.apache.org/)
