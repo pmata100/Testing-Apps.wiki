@@ -1,6 +1,6 @@
 Overview
 
-[*Home](Home)
+*[Home](Home)
 
 [What is Mobile Testing](https://github.com/pmata100/Testing-Apps/wiki/What-is-Mobile-Testing%3F)
 
