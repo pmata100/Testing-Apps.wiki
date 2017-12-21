@@ -36,6 +36,8 @@ The following are snapshots of the different test types included in the plan.
 
 ### Admin Function
 
+![admin function - example](https://user-images.githubusercontent.com/11915117/34261409-1019b736-e637-11e7-9901-b7d88c5c05e0.png)
+
 ### Report Test
 
 ### Dashboard
