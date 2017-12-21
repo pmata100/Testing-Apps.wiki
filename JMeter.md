@@ -10,7 +10,7 @@ To create a performance test with JMeter, you will need to follow the steps belo
 
 **3. Load Test Analysis**
 
-In this Wiki, we will focus on JMeter Threads Groups and Listeners. 
+In this Wiki, we will focus on the following element of a test plan: JMeter Threads Groups and Listeners. 
 
 ## JMeter Thread Groups 
 
