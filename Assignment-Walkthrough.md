@@ -60,7 +60,7 @@ Add different Listener type to visualize test results. See image below.
 
 The 'View Tree' Listener is particularly useful to debug the script before adding more user to the test group and define a baseline before scaling up.
 
-
+![listener view tree](https://user-images.githubusercontent.com/11915117/34279714-8a4c5a1a-e680-11e7-871d-a77ca947379e.png)
 
 ### Step 5
 
