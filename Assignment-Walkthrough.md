@@ -35,6 +35,6 @@ Open the exported .jmx file in JMeter
 
 Make sure the first Thread Group is created, as shown in the image below:
 
-![thread count - sample ap](https://user-images.githubusercontent.com/11915117/34277461-c884ffba-e673-11e7-964d-673b9c15ac66.png)
+![thread group - sample app](https://user-images.githubusercontent.com/11915117/34277499-02f52fda-e674-11e7-830a-7e1ffa1bc68a.png)
 
 ## Step 5
