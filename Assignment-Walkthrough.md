@@ -1,6 +1,7 @@
 ## TEST PLAN
 
-## Step 1    
+### Step 1  
+  
 Create a test plan - Version Control, which includes the following elements:    
 * Date
 * Version
