@@ -16,7 +16,7 @@ According to IEEE Computer Society Software & Systems Engineering Standards Comm
 
 ## TEST PLAN - Example
 
-Following is an example of a test plan desing for testing the RPP application. 
+Following is an example of a test plan desing for testing the [RPP application](http://quickforms3.eecs.uottawa.ca/rpp/index.html). 
 
 RPP is a clinical performance monitoring app developed to help medical students track their progress towards achivement of medical training curriculum goals. The app let medical students monitor the depth and breadth of clinical conditions they are exposed to during their medical training. It offers a report section, where students can see at a glance how well they are doing during their training years. The Test plan was developed by Akosua Asamoah, MEBT student at the University of Ottawa. 
 
