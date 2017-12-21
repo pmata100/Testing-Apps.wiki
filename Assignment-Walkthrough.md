@@ -40,3 +40,5 @@ Make sure the first Thread Group is created, as shown in the image below:
 ## Step 5
 
 Duplicate the Thread Group and modify the number of users, ramp up time and loop count. See image below.
+
+![duplicate thread group](https://user-images.githubusercontent.com/11915117/34278212-79f1ee4a-e677-11e7-8b60-935527a96446.png)
