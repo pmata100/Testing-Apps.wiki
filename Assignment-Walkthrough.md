@@ -60,7 +60,7 @@ Add at least one Listener type to visualize test results. See image below.
 
 ### Step 5
 
-Run a test and document results.
+Run different tests and document results.
 
 
 
