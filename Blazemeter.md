@@ -10,7 +10,7 @@ To run Load Test in JMeter, first install the BlazeMeter chrome extension:
 4. Get More Extensions and search 'BlazeMeter'
 5. Click on 'Add Extension'
 
-Once the extension is added, you will see BlazeMeter icon on the top right side of the browser. Sign up to BlazeMeter to start using it and export the .jmx to JMeter.
+Once the extension is added to your browser, you will see BlazeMeter icon on the top right side of the browser. Sign up to BlazeMeter to start using it and export the .jmx to JMeter.
 
 ![blazemeter chorme extension](https://user-images.githubusercontent.com/11915117/34243089-3ad0e1ba-e5ed-11e7-9ced-965f7706a546.png)
 
