@@ -18,7 +18,7 @@ Use the following template to create your test plan:
 
 **_Note:_** Make sure to include both user types (Admins and Users) in your test cases.
 
-## LOAD TEST 
+## PERFORMANCE TEST
 
 ### Step 1
 
