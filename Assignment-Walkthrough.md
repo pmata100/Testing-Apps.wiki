@@ -9,11 +9,18 @@ Create a test plan - Version Control, which includes the following elements:
 
 Create the following test plans: 1) Functional mobile plan 2) Admin function test plan 3) Report test 4) Dashboard
 
-Use the following template to complete your test plan
+Use the following template to complete your test plan:
 
- 
+![test plan template](https://user-images.githubusercontent.com/11915117/34276549-f0b9ccc6-e66f-11e7-920d-1c90019bbc5f.png)
+
+**_Note:_** Make sure to include both user types (Admins and Users) in your test cases.
+
+## Step 3
+
+Create a Test plan in BlazeMeter: 
 
 
-Step 3
-Step 4
-Step 5
+## Step 4
+
+
+## Step 5
