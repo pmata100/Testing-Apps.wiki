@@ -43,6 +43,12 @@ Duplicate the Thread Group to add different test scenarios. See image below.
 
 ![duplicate thread group](https://user-images.githubusercontent.com/11915117/34278212-79f1ee4a-e677-11e7-8b60-935527a96446.png)
 
-Modify number of users, ramp up time and loop count. See mage below.
+Modify number of users, ramp up time and loop count. See image below.
 
 ![modify thread group](https://user-images.githubusercontent.com/11915117/34278320-03680434-e678-11e7-9a29-126440c69f11.png)
+
+## Step 6
+
+Add at least one Listener type to visualize test results. See image below.
+
+
