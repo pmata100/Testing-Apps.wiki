@@ -35,6 +35,10 @@ Figure 2: JMeter Thread Group - Detail
 
 Listeners let you visualize ("listen") your JMeter test plan results in the form of tables, graphs, trees or aggregate reports.
 
+ * Graphs: Used to visualize response times on a graph.
+ * Results Tree: Shows details of sampler requests and responses. 
+ * Tables and aggregate result: Shows summary of sampler response.
+
 
 
 
