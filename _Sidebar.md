@@ -8,6 +8,10 @@ TESTING A MOBILE APP
 
   * [Test Plan](https://github.com/pmata100/Testing-Apps/wiki/Test-Plan)
   * [Testing Tools](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
+    * [JMeter](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
+    * [Load Test in JMeter using BlazeMeter ](https://github.com/pmata100/Testing-Apps/wiki/Testing-Tools)
+
+
 
 TUTORIALS
 
