@@ -38,3 +38,5 @@ Make sure the first Thread Group is created, as shown in the image below:
 ![thread group - sample app](https://user-images.githubusercontent.com/11915117/34277499-02f52fda-e674-11e7-830a-7e1ffa1bc68a.png)
 
 ## Step 5
+
+Duplicate the Thread Group and modify the number of users, ramp up time and loop count. See image below.
