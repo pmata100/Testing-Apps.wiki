@@ -17,6 +17,7 @@ Is an open source application, 100% Pure Java, designed to load test functional 
 To create a performance test with JMeter, you will need to follow the steps below (Apache Software Foundation, 2017b) :
 
 **1. Build a test plan:** JMeter lets you record a test plan or you can manually build your plan. The test plan lists the steps JMeter will execute when run. When building the test plan you will need to specify one (or many) Thread Group(s), logic controllers, sample generating controllers, listeners, timers, assertions and configuration elements. For more information on each of these elements, click [Apache JMeter - User’s Manual: Getting Started](http://jmeter.apache.org/usermanual/get-started.html). 
+
 JMeter Threads Groups control the number of threads or users that will hit the application. For each Thread Group, you can control the following elements:
 
 
