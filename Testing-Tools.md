@@ -22,9 +22,7 @@ JMeter Threads Groups control the number of threads or users that will hit the a
 
 
    a. Number of Threads: Number of users that will hit the application
-
    b. Ramp-Up Period: How long it will take JMeter to run all threads.
-
    c. Loop Count: Number of iterations for each test.
 
 The following images show a sample of JMeter GUI.
