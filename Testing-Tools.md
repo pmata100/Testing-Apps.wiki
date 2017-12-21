@@ -33,6 +33,9 @@ The following images show a sample of JMeter GUI.
 
 Figure 1: “: JMeter: Add a Thread Group
 
+![thread group](https://user-images.githubusercontent.com/11915117/34241408-438b8df0-e5e3-11e7-9b84-057d0ebbd3a7.png)
+
+Figure 2: “: Thread Group
 
 
 
