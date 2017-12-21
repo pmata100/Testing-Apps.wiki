@@ -7,7 +7,6 @@ This wiki will give you an introduction on how to test and evaluate an app. The 
   * Test Plan
   * Testing Tools: JMeter and BlazeMeter
 * Tutorials
-* Assignment: Testing plan for 'Sample App'
-* Project: Testing plan for CWS
+* Assignment: Testing the 'Sample App'
 
 
