@@ -17,7 +17,16 @@ Use the following template to complete your test plan:
 
 ## Step 3
 
-Create a Load Test plan in BlazeMeter. 
+Create a Load Test plan in BlazeMeter for Login Screen
+
+  1. Sign in to BlazeMeter
+  2. Give your test plan a Name
+  3. Start recording your load test plan
+  4. Once you have finished recording - Click on Stop
+  5. Export the file to JMeter by clicking on .jmx
+
+
+
 
 
 ## Step 4
