@@ -21,9 +21,9 @@ To create a performance test with JMeter, you will need to follow the steps belo
 JMeter Threads Groups control the number of threads or users that will hit the application. For each Thread Group, you can control the following elements:
 
 
-   a. Number of Threads: Number of users that will hit the application
-   b. Ramp-Up Period: How long it will take JMeter to run all threads.
-   c. Loop Count: Number of iterations for each test.
+* Number of Threads: Number of users that will hit the application
+* Ramp-Up Period: How long it will take JMeter to run all threads.
+* Loop Count: Number of iterations for each test.
 
 The following images show a sample of JMeter GUI.
 
