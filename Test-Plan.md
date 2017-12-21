@@ -40,6 +40,8 @@ The following are snapshots of the different test types included in the plan.
 
 ### Report Test
 
+![report test - example](https://user-images.githubusercontent.com/11915117/34261451-287e6772-e637-11e7-9b40-accc30c34074.png)
+
 ### Dashboard
 
 ### REFERENCES
