@@ -44,6 +44,8 @@ The following are snapshots of the different test types included in the plan.
 
 ### Dashboard
 
+![dashboard test](https://user-images.githubusercontent.com/11915117/34261474-3a2bbff6-e637-11e7-952d-99fdcbab8abc.png)
+
 ### REFERENCES
 
 Bach, J. (n.d.). Test Plan Evaluation Model Test Plan Evaluation Model. Retrieved from [http://www.satisfice.com](http://www.satisfice.com)
