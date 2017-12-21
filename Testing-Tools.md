@@ -54,3 +54,5 @@ Apache Software Foundation. (2017a). Apache JMeter - Apache JMeterTM. Retrieved 
 
 Apache Software Foundation. (2017b). Apache JMeter - User’s Manual: Getting Started. Retrieved December 20, 2017, from [http://jmeter.apache.org/usermanual/get-started.html](http://jmeter.apache.org/usermanual/get-started.html)
 
+Molyneaux, I. (2009). The art of application performance testing. O’Reilly Media, Inc. Retrieved from https://en.wikipedia.org/wiki/Software_performance_testing#Load_testing
+
