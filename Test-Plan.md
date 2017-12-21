@@ -24,6 +24,9 @@ The following test plan  template was used for the RPP application. RPP is a cli
 
 ### Functional Test
 
+![functional test - example](https://user-images.githubusercontent.com/11915117/34261115-2510e886-e636-11e7-8335-57d98360a5a3.png)
+
+
 ### Functional Mobile
 
 ### Admin Function
