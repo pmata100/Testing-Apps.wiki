@@ -23,13 +23,15 @@ JMeter Thread Groups control the number of threads (users) that will hit the app
 
 The following images show a sample of JMeter GUI.
 
+**JMeter Add New Thread Group**
+
 ![jmeter - add a thread](https://user-images.githubusercontent.com/11915117/34240974-0be5e646-e5e0-11e7-9e18-c96ca7339af8.png)
 
-Figure 1: JMeter Add New Thread Group
+**JMeter Thread Group - Detail**
 
 ![thread group](https://user-images.githubusercontent.com/11915117/34241408-438b8df0-e5e3-11e7-9b84-057d0ebbd3a7.png)
 
-Figure 2: JMeter Thread Group - Detail
+
 
 ## Listeners
 
