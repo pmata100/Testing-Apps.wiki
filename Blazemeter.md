@@ -1,4 +1,6 @@
-BlazeMeter is a self-serve load testing platform compatible with JMeter. BlazeMeter can be used to test your mobile app, websites, database, etc. It can simulate thousands of concurrent users. 
+BlazeMeter is a self-serve load testing platform compatible with JMeter. 
+
+BlazeMeter can be used to test your mobile app, websites, database, etc. It can simulate thousands of concurrent users. 
 
 BlazeMeter let you load your load test in JMeter.
 
