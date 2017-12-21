@@ -57,6 +57,8 @@ test max load accepted by the app.
 
 * [Building a Test Plan](http://jmeter.apache.org/usermanual/build-test-plan.html)
 
+* [Analyzing JMeter Results](https://octoperf.com/blog/2017/10/19/how-to-analyze-jmeter-results/)
+
 ### BlazeMeter
 
 * [BlazeMeter & JMeter](https://www.blazemeter.com/jmeter)
