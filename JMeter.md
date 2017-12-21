@@ -54,7 +54,9 @@ Listeners let you visualize ("listen") your JMeter test plan results. Some Liste
 
 ![listener summary report example](https://user-images.githubusercontent.com/11915117/34259771-877a1966-e631-11e7-8876-16352be26c1a.png)
 
-To add a Listener to your test plan, select the Thread Group, click on Edit -> Add -> Listener and select the Listener type, e.g. View Result Tree, 
+To add a Listener to your test plan, select the Thread Group, click on Edit -> Add -> Listener and select the Listener type, e.g. View Result Tree, Aggregate Graph, Aggregate Report, etc.
+
+![how to add a listener](https://user-images.githubusercontent.com/11915117/34260042-78b1d81e-e632-11e7-958f-d8d208ceaa40.png)
 
 ### REFERENCES
 Apache Software Foundation. (2017a). Apache JMeter - Apache JMeterTM. Retrieved December 20, 2017, from [http://jmeter.apache.org/](http://jmeter.apache.org/)
