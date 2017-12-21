@@ -20,6 +20,8 @@ The following test plan  template was used for the RPP application. RPP is a cli
 
 ### Version Control
 
+![vesrion control - example](https://user-images.githubusercontent.com/11915117/34261077-06133146-e636-11e7-8194-2d5d3cb433b8.png)
+
 ### Functional Test
 
 ### Functional Mobile
