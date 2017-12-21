@@ -16,11 +16,11 @@ Make sure to include in your test plan the following items:
 Include in your Test plan the following users and corresponding access privileges:
 
 * **Admins** - Role: Admin    
-  Username: admin
+  Username: admin    
   Password: admin
 
 * **TestUser** - Role: User    
-  Username: TestUser
+  Username: TestUser    
   Password: testuser
 
 ## 2. Test Performance
