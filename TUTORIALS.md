@@ -6,4 +6,4 @@
 
 ## BlazeMeter
 
-[BlazeMeter & JMeter](https://www.blazemeter.com/jmeter)
+* [BlazeMeter & JMeter](https://www.blazemeter.com/jmeter)
