@@ -13,9 +13,6 @@ TUTORIALS
 
     * JMeter
 
-
-
-  
-Assignment
+ASSIGNMENT
 
 * Testing the 'Sample App'
