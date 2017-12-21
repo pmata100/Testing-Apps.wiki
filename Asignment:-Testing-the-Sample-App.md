@@ -13,7 +13,7 @@ Make sure to include in your test plan the following items:
    * Report Test
    * Dashboard
 
-Include in your Test plan the following users and corresponding access privileges:
+Use the following users and corresponding access privileges:
 
 * **Admins - Role: Admin**  
  
