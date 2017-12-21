@@ -2,7 +2,7 @@ Testing Tools
 
 ### TUTORIALS
 
-JMeter
+**JMeter**
 
 * [Building a Test Plan](http://jmeter.apache.org/usermanual/build-test-plan.html)
 
