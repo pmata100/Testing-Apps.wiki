@@ -17,4 +17,4 @@ TESTING A MOBILE APP
 
 ASSIGNMENT
 
-* Testing the 'Sample App'
+* [Testing the 'Sample App'](https://github.com/pmata100/Testing-Apps/wiki/Asignment:-Testing-the-Sample-App)
