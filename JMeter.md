@@ -2,15 +2,6 @@
 
 Is an open source application, 100% Pure Java, designed to load test functional behaviour and measure performance (Apache Software Foundation, 2017a). 
 
-
-**Performance test** is carried over to measure how different components of an app perform under specific conditions. This type of tests are designed to ensure scalability and reliability of the product or system and allows identifying any possible performance issues so they can be addressed prior to deployment of an app. Performance tests can be classified into different categories (Molyneaux, 2009). This Wiki will focus on the following two types of performance tests::
-
-
-  a) **Load Test**, is the process of adding load to a system to measure and analyze system response. Load Tests measures system response under expected workload circumstances.
-
-  b) **Stress Test**, is the process of adding load to a system above the expected maximum load in order to measure system response during peak workload conditions.
-
-
 To create a performance test with JMeter, you will need to follow the steps below (Apache Software Foundation, 2017b) :
 
 **1. Build a test plan:** JMeter lets you record a test plan or you can manually build your plan. The test plan lists the steps JMeter will execute when run. When building the test plan you will need to specify one (or many) Thread Group(s), logic controllers, sample generating controllers, listeners, timers, assertions and configuration elements. For more information on each of these elements, click [Apache JMeter - User’s Manual: Getting Started](http://jmeter.apache.org/usermanual/get-started.html). 
