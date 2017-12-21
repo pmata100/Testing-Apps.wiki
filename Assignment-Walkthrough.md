@@ -7,9 +7,9 @@ Create a test plan - Version Control, which includes the following elements:
 
 ## Step 2
 
-Create the following test plans: 1) Functional mobile plan 2) Admin function test plan 3) Report test 4) Dashboard
+Create the following test plans for: 1) Functional mobile 2) Admin function 3) Report test 4) Dashboard
 
-Use the following template to complete your test plan:
+Use the following template to create your test plan:
 
 ![test plan template](https://user-images.githubusercontent.com/11915117/34276549-f0b9ccc6-e66f-11e7-920d-1c90019bbc5f.png)
 
@@ -17,14 +17,13 @@ Use the following template to complete your test plan:
 
 ## Step 3
 
-Create a Load Test plan in BlazeMeter for Login Screen
+Create a 'Load Test' plan in BlazeMeter for Login Screen
 
   1. Sign in to BlazeMeter
-  2. Give your test plan a Name
+  2. Give your 'Load Test' plan a Name
   3. Start recording your load test plan
   4. Once you have finished recording - Click on Stop
   5. Export the file to JMeter by clicking on .jmx
-
 
 
 
