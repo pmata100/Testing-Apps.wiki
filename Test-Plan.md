@@ -32,6 +32,8 @@ The following are snapshots of the different test types included in the plan.
 
 ### Functional Mobile
 
+![functional mobile - example](https://user-images.githubusercontent.com/11915117/34261380-fb252310-e636-11e7-9b75-6e36c0754f0d.png)
+
 ### Admin Function
 
 ### Report Test
