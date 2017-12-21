@@ -2,7 +2,7 @@
 
 ## 1. Test Plan
 
-Create a Test plan for functional testing of the Sample App: http://quickforms3.eecs.uottawa.ca/sample/index.html
+Create a Test plan for functional testing of the [Sample App](http://quickforms3.eecs.uottawa.ca/sample/index.html)
 
 Make sure to include in your test plan the following items:
 
@@ -12,6 +12,16 @@ Make sure to include in your test plan the following items:
    * Admin Function
    * Report Test
    * Dashboard
+
+Include in your Test plan the following users and corresponding access privileges:
+
+Admins - Admin Role
+Username: admin
+Password: admin
+
+Users - 
+Username: TestUser
+Password: testuser
 
 ## 2. Test Performance
 
