@@ -14,14 +14,11 @@ Create the following test plans for: 1) Control Version 2) Functional  3) Functi
 
 Use the following templates to create your test plan:
 
-* Version Control Template
+* VERSION CONTROL TEMPLATE
 
-![version control template](https://user-images.githubusercontent.com/11915117/34310897-fc259442-e727-11e7-8934-dcea2e801d21.png)
+![version control template](https://user-images.githubusercontent.com/11915117/34310950-5893d9be-e728-11e7-9ef9-e82adafac01a.png)
 
-
-* Functional Test Template
-
-
+* FUNCTIONAL TEST TEMPLATE
 
 ![test plan template1](https://user-images.githubusercontent.com/11915117/34286726-90a1b948-e6b0-11e7-994d-f1068db8d96d.png)
 
