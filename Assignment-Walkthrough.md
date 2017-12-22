@@ -10,7 +10,7 @@ Create a test plan - Version Control, which includes the following elements:
 
 ### Step 2
 
-Create the following test plans for: 1) Functional mobile 2) Admin function 3) Report test 4) Dashboard
+Create the following test plans for: 1) Control Version 2) Functional  3) Functional Mobile
 
 Use the following template to create your test plan:
 
