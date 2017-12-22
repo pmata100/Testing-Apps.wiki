@@ -11,6 +11,7 @@ TESTING A MOBILE APP
   
     * [JMeter](https://github.com/pmata100/Testing-Apps/wiki/JMeter)
     * [BlazeMeter -> Load Test in JMeter](https://github.com/pmata100/Testing-Apps/wiki/BlazeMeter)
+    * [Selenium](https://github.com/pmata100/Testing-Apps/wiki/Selenium)
 
 
 
