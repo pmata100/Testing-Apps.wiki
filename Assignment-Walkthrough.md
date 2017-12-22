@@ -64,7 +64,7 @@ Use the 'View Tree' Listener to debug the script before adding more users to the
 
 ### Step 5
 
-Run different tests and document results.
+Run different tests and document your results.
 
 ### RELATED TUTORIALS
 
