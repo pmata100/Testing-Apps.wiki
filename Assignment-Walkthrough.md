@@ -14,7 +14,8 @@ Create the following test plans for: 1) Functional mobile 2) Admin function 3) R
 
 Use the following template to create your test plan:
 
-![test plan template](https://user-images.githubusercontent.com/11915117/34276549-f0b9ccc6-e66f-11e7-920d-1c90019bbc5f.png)
+![test plan template1](https://user-images.githubusercontent.com/11915117/34286726-90a1b948-e6b0-11e7-994d-f1068db8d96d.png)
+
 
 **_Note:_** Make sure to include both user types (Admins and Users) in your test cases.
 
