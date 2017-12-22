@@ -1,6 +1,6 @@
 # Requirements
 
-## 1. Test Plan
+## 1. Functional Test Plan
 
 Create a Test plan for functional testing of the [Sample App](http://quickforms3.eecs.uottawa.ca/sample/index.html)
 
