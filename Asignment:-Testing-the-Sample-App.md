@@ -10,7 +10,7 @@ Make sure to include in your test plan the following items:
    * Functional Test
    * Functional Mobile
 
-Use the following users and corresponding access privileges:
+Make sure to add test cases for the following users and corresponding access privileges:
 
 * **Admins - Role: Admin**  
  
