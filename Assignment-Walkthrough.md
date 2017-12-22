@@ -65,9 +65,11 @@ Add different Listener types to visualize test results. See image below.
 
 ![add listener - graph results](https://user-images.githubusercontent.com/11915117/34278420-a63266fa-e678-11e7-985b-de4888513f1c.png)
 
+**Graph Results**
+
 ![listener - graph results](https://user-images.githubusercontent.com/11915117/34310800-8f74d682-e727-11e7-84a5-b9369b87565c.png)
 
-Use the 'View Tree' Listener to debug the script before adding more users to the test group. Also, the 'View Tree' listener is useful to define a baseline before scaling up.
+Use the **'View Tree' Listener** to debug the script before adding more users to the test group. Also, the 'View Tree' listener is useful to define a baseline before scaling up.
 
 ![listener view tree](https://user-images.githubusercontent.com/11915117/34279714-8a4c5a1a-e680-11e7-871d-a77ca947379e.png)
 
