@@ -9,9 +9,6 @@ Make sure to include in your test plan the following items:
    * Control Version
    * Functional Test
    * Functional Mobile
-   * Admin Function
-   * Report Test
-   * Dashboard
 
 Use the following users and corresponding access privileges:
 
