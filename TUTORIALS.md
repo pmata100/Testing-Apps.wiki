@@ -7,3 +7,7 @@
 ## BlazeMeter
 
 * [BlazeMeter & JMeter](https://www.blazemeter.com/jmeter)
+
+## Selenium
+
+[Selenium HQ - Browser Automation](http://www.seleniumhq.org/docs/)
