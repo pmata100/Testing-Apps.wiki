@@ -1,4 +1,4 @@
-## TEST PLAN
+## FUNCTIONAL TEST PLAN
 
 ### Step 1  
   
