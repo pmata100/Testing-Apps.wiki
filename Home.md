@@ -5,7 +5,7 @@ This wiki will give you an introduction on how to test and evaluate an app. The 
 * What is mobile testing?
 * Testing a mobile an App
   * Test Plan
-  * Testing Tools: JMeter and BlazeMeter
+  * Testing Tools: JMeter, BlazeMeter and Selenium
 * Tutorials
 * Assignment: Testing the 'Sample App'
 
