@@ -12,7 +12,9 @@ Create a test plan - Version Control, which includes the following elements:
 
 Create the following test plans for: 1) Control Version 2) Functional  3) Functional Mobile
 
-Use the following template to create your test plan:
+Use the following templates to create your test plan:
+
+
 
 ![test plan template1](https://user-images.githubusercontent.com/11915117/34286726-90a1b948-e6b0-11e7-994d-f1068db8d96d.png)
 
