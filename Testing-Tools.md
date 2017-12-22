@@ -17,8 +17,4 @@ Load Test is the process of adding load to a system to measure and analyze syste
 
 Stress Test is the process of adding load to a system above the expected maximum load in order to measure system response during peak workload conditions.
 
-There are various tools that can be used for this purpose. In this Wiki, we will provide an introduction to two tools that can be used for performance testing: 
-
-* [JMeter](https://github.com/pmata100/Testing-Apps/wiki/JMeter)
-* [BlazeMeter](https://github.com/pmata100/Testing-Apps/wiki/BlazeMeter)
 
