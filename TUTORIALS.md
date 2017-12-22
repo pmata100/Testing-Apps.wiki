@@ -10,4 +10,4 @@
 
 ## Selenium
 
-[Selenium HQ - Browser Automation](http://www.seleniumhq.org/docs/)
+* [Selenium HQ - Browser Automation](http://www.seleniumhq.org/docs/)
