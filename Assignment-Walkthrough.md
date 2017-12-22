@@ -20,8 +20,8 @@ Use the following templates to create your test plan:
 
 * FUNCTIONAL TEST TEMPLATE
 
-![test plan template1](https://user-images.githubusercontent.com/11915117/34286726-90a1b948-e6b0-11e7-994d-f1068db8d96d.png)
 
+![functional testing template](https://user-images.githubusercontent.com/11915117/34311009-ab37453e-e728-11e7-98d3-684c2bccfbe6.png)
 
 **_Note:_** Make sure to include both user types (Admins and Users) in your test cases.
 
