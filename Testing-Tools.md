@@ -2,6 +2,8 @@
 
 Functional testing is conducted to validate the product or system complies with specified system requirements - What the system does. Test cases are written based on the specifications of the product. Each test case describes the input data and expected results. Testers observe the results and validate them against system requirements. A Pass/fail status is assigned to each test case (WIKIPEDIA, 2017).
 
+Functional testing if often performed manually by testers. The key is to define data inputs and expected outputs for manual testing. Tools like [Selenium](http://www.seleniumhq.org/) can be used to automate functional testing. It records and replay testing steps performed by testers, including expected outputs.
+
 
 ## Performance test (Quality of Service)
 
